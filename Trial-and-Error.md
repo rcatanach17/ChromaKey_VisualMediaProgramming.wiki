@@ -3,13 +3,14 @@ Welcome to the ChromaKey_VisualMediaProgramming wiki!
 ## Initial testing of chroma-key algorithm:
 <br />
 Initial video:
-![2022-11-30 (2)](https://user-images.githubusercontent.com/118682705/204849366-ecd41705-c14f-42f1-9f64-29f523603c58.png)
-<br />
+![2022-11-30 (2)](https://user-images.githubusercontent.com/118682705/204851255-ef9dd5ce-3392-4ef3-a92a-e18020a6d7e2.png)
+
 Background that will replace green screen:
-![Image.jpeg](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/003f016a-7ebb-4756-94e8-f3001d6a8947/Image.jpeg)
+![](https://th.bing.com/th/id/R.1851c208b5fbab690f634d80725c5be2?rik=6pmCwYdByCcejA&pid=ImgRaw&r=0)
 <br />
 Result:
-![Image (1).jpeg](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1eae6a16-5ab8-4ce2-a1f3-2b629d940fee/Image_(1).jpeg)
+![chroma](https://user-images.githubusercontent.com/118682705/204851978-0975a7ff-c387-49ec-9392-d50a09cf6171.png)
+
 <br />
 Results showed  that the green screen we used blended in with the foreground too much. This led to the thought that the shade of green might not be the best for it is to light and thus easier to blend in with the foreground. New video will be filmed with a more deep green color and settle lighting.
 <br />
@@ -22,4 +23,5 @@ After that, the mask was not ready to use yet. So we looked to find a method tha
 
 <br />
 Final output with changed background:
-![2022-11-30 (1)](https://user-images.githubusercontent.com/118682705/204850749-b2bb31a7-0e7e-43d0-b80f-d019da39437a.png)
+![2022-11-30 (1)](https://user-images.githubusercontent.com/118682705/204852100-44694e89-5fa7-442d-9f5c-1187f48a4523.png)
+
