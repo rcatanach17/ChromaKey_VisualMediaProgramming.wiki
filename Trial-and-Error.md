@@ -3,7 +3,7 @@ Welcome to the ChromaKey_VisualMediaProgramming wiki!
 ## Initial testing of chroma-key algorithm:
 <br />
 Initial video:
-![2022-11-30 (2)](https://user-images.githubusercontent.com/118682705/204851255-ef9dd5ce-3392-4ef3-a92a-e18020a6d7e2.png)
+https://drive.google.com/file/d/1FLP5UzOJ37O7ndNnLdUANqH20gWhvORy/view?usp=sharing
 
 Background that will replace green screen:
 ![](https://th.bing.com/th/id/R.1851c208b5fbab690f634d80725c5be2?rik=6pmCwYdByCcejA&pid=ImgRaw&r=0)
@@ -23,5 +23,5 @@ After that, the mask was not ready to use yet. So we looked to find a method tha
 
 <br />
 Final output with changed background:
-![2022-11-30 (1)](https://user-images.githubusercontent.com/118682705/204852100-44694e89-5fa7-442d-9f5c-1187f48a4523.png)
+[https://drive.google.com/file/d/1ox70QuVMhdZNvovSdx4VEFdPO7UNsiux/view?usp=sharing](https://drive.google.com/file/d/1ox70QuVMhdZNvovSdx4VEFdPO7UNsiux/view?usp=sharing) 
 
